@@ -42,7 +42,10 @@ Own feature: number of backup copies (multiplies storage and time) and a low-spa
 | Optional hosted help desk page | Platform that deploys from GitHub (e.g. GitHub Pages) | PaaS |
 | Linux practice / testing tools | VM (VirtualBox locally, or a cloud VM) | IaaS (if a cloud VM) |
 
-Sharing exercise: share one fictional file with "Viewer" access, then remove access. (INSERT SCREENSHOT)
+Sharing exercise: I uploaded a fictional file (lab_test_file.txt) to Google Drive and shared it with my second account as Viewer (view-only). Then I removed the access.
+
+<img src="IMG20261221193215.jpg" width="500" alt="Shared as Viewer">
+<img src="IMG20261221193946.jpg" width="500" alt="Access removed">
 
 | Risk | Reduction |
 |---|---|
@@ -51,4 +54,4 @@ Sharing exercise: share one fictional file with "Viewer" access, then remove acc
 | Data lost or deleted | keep local copy + cloud backup (two places) |
 
 ## 6. One problem I faced
-(WRITE YOUR OWN: what broke, how you fixed it, what you'd improve.)
+At first my help desk page loaded without any styling and the logo was missing. In the Network tab I could see that style.css and logo.png were not found. I had copied only two files into my Linux folder, so the server had nothing to send. I fixed it by copying the full project into the folder and restarting the server. Next time I would run ls to check all files before testing.
