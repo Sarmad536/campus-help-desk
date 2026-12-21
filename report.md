@@ -9,7 +9,7 @@
 ## 2. 200 and 404 requests
 The Network tab shows 200 OK for index.html, style.css and logo.png, and 404 Not Found for missing-banner.png (deliberate).
 
-<img src="network.jpg" width="600" alt="Network tab showing 200 and 404">
+<img src="IMG20261221160512.jpg" width="600" alt="Network tab showing 200 and 404">
 
 **Why 404 does not mean the server is down:** a 404 is a reply from the server. The server is running and answered, saying "I have no file at that address". A down server gives no reply at all (connection refused / timeout).
 
