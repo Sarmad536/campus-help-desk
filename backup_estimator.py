@@ -43,3 +43,4 @@ else:
     print(f"Result: the backup does NOT fit. Short by {needed_gb - storage_gb:.3f} GB.")
 
 print(f"Estimated time: {seconds:.1f} seconds ({seconds/60:.1f} minutes)")
+print(f"Estimated time in hours: {seconds/3600:.3f} h")
