@@ -7,8 +7,9 @@
 - Estimator is a plain command-line script (loops + if statements).
 
 ## 2. 200 and 404 requests
-Screenshot 1: `index.html`, `style.css`, `logo.png` -> 200 OK. (INSERT SCREENSHOT)
-Screenshot 2: `missing-banner.png` -> 404 Not Found (deliberate). (INSERT SCREENSHOT)
+The Network tab shows 200 OK for index.html, style.css and logo.png, and 404 Not Found for missing-banner.png (deliberate).
+
+<img src="network.jpg" width="600" alt="Network tab showing 200 and 404">
 
 **Why 404 does not mean the server is down:** a 404 is a reply from the server. The server is running and answered, saying "I have no file at that address". A down server gives no reply at all (connection refused / timeout).
 
